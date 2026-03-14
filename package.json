@@ -1,0 +1,36 @@
+{
+  "name": "seedling",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "build": "tsc -b tsconfig.packages.json --pretty false",
+    "build:admin": "npm --workspace admin-dashboard run build",
+    "build:student": "npm --workspace student-app run build",
+    "dev:admin": "npm --workspace admin-dashboard run dev -- --host 127.0.0.1 --port 4174",
+    "dev:bridge": "npm --workspace @seedling/seed-bridge run start",
+    "dev:control-plane": "npm --workspace @seedling/control-plane run start",
+    "dev:bridge:fixture": "SEED_BRIDGE_LESSON_ENGINE_PATH=./packages/lesson-engine/src/does-not-exist.js npm --workspace @seedling/seed-bridge run start",
+    "dev:student:bridge": "npm --workspace student-app run dev -- --host 127.0.0.1 --port 4173",
+    "typecheck": "tsc -p tsconfig.json --pretty false",
+    "test": "vitest run",
+    "test:bridge": "npm --workspace @seedling/seed-bridge test",
+    "test:control-plane": "npm --workspace @seedling/control-plane test",
+    "test:lesson-engine": "npm --workspace @seedling/lesson-engine test",
+    "test:seed-core": "npm --workspace @seedling/seed-core test",
+    "test:smoke": "vitest run tests/smoke",
+    "qa:full": "npm run typecheck && npm run build && npm run test:smoke && npm run test:seed-core && npm run test:lesson-engine && npm run test:bridge && npm run test:control-plane && npm run build:student && npm run build:admin",
+    "lint": "biome check README.md biome.json package.json tsconfig.base.json tsconfig.json tsconfig.packages.json vitest.config.ts docs/offline-demo-checklist.md packages/contracts/package.json packages/contracts/tsconfig.json packages/contracts/src packages/contracts/fixtures packages/storage/package.json packages/storage/tsconfig.json packages/storage/src tests",
+    "format": "biome check --write README.md biome.json package.json tsconfig.base.json tsconfig.json tsconfig.packages.json vitest.config.ts docs/offline-demo-checklist.md packages/contracts/package.json packages/contracts/tsconfig.json packages/contracts/src packages/contracts/fixtures packages/storage/package.json packages/storage/tsconfig.json packages/storage/src tests"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@types/node": "^22.10.2",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "esbuild": "^0.27.4",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}

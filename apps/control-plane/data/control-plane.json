@@ -1,0 +1,472 @@
+{
+  "assignments": [
+    {
+      "assignmentId": "asg_d256030b-5e78-42e8-80b1-4492be052f4c",
+      "createdAt": "2026-03-14T23:45:39.946Z",
+      "learnerId": "learner-demo-1",
+      "deviceId": "device-demo-1",
+      "status": "pending",
+      "envelope": {
+        "envelope": {
+          "version": "1.0",
+          "envelopeId": "env_249ecf9b-1aab-4826-a613-f6c668748cb5",
+          "seedId": "seed_39862aa4-31e2-43f3-922a-122e72b58d0a",
+          "issuedAt": "2026-03-14T23:45:39.946Z",
+          "issuer": {
+            "orgId": "seedling-labs",
+            "keyId": "seedling-key-1"
+          },
+          "learnerId": "learner-demo-1",
+          "deviceId": "device-demo-1",
+          "pack": {
+            "packId": "g11-physics-en-core",
+            "version": "1.0.0",
+            "grade": "11",
+            "subject": "physics",
+            "language": "English",
+            "templateId": "physics_v1"
+          },
+          "delivery": {
+            "channel": "sync"
+          },
+          "seed": {
+            "raw": "G11|Physics|Thermal Nuclear And Electrical Physics|Lang:English|Ctx:Local Science Examples|Mode:Visual",
+            "grade": "11",
+            "subject": "physics",
+            "topic": "thermal nuclear and electrical physics",
+            "language": "English",
+            "context": "Local Science Examples",
+            "mode": "visual"
+          }
+        },
+        "signature": "31f0ae5af8b94ffec5b82ed8fb0a2165e5beec0a9b94f5f151ce77357ed26d5bfb0fb28c513535ba9a20cd87e960dcffd9a0395a9f9e3550fed288d412b47c02",
+        "publicKey": "2002a0794d4723c48a969ac7ba2728b33cf688ecf13bee46a5ccb3607d9e3a13"
+      }
+    },
+    {
+      "assignmentId": "asg_c0cba4c7-5735-436d-80a9-becde22c413b",
+      "createdAt": "2026-03-14T15:15:39.758Z",
+      "learnerId": "learner-demo-1",
+      "deviceId": "device-demo-1",
+      "status": "pending",
+      "envelope": {
+        "envelope": {
+          "version": "1.0",
+          "envelopeId": "env_a4007cec-7ac9-48fb-8d5c-482089d0b9f5",
+          "seedId": "seed_c56d0b02-f3ce-40a2-9820-e9e746eff300",
+          "issuedAt": "2026-03-14T15:15:39.758Z",
+          "issuer": {
+            "orgId": "seedling-labs",
+            "keyId": "seedling-key-1"
+          },
+          "learnerId": "learner-demo-1",
+          "deviceId": "device-demo-1",
+          "pack": {
+            "packId": "g11-physics-en-core",
+            "version": "1.0.0",
+            "grade": "11",
+            "subject": "physics",
+            "language": "English",
+            "templateId": "physics_v1"
+          },
+          "delivery": {
+            "channel": "dashboard",
+            "sourceName": "snr_physics_25_syll.pdf"
+          },
+          "seed": {
+            "raw": "G11|Physics|Thermal Nuclear And Electrical Physics|Lang:English|Ctx:Local Science Examples|Mode:Visual",
+            "grade": "11",
+            "subject": "physics",
+            "topic": "thermal nuclear and electrical physics",
+            "language": "English",
+            "context": "Local Science Examples",
+            "mode": "visual"
+          },
+          "guidance": {
+            "source_title": "Physics 2025 v1.3 General senior syllabus",
+            "focus_heading": "Thermal, nuclear and electrical physics",
+            "focus_summary": "In Unit 1, students explore the ways Physics is used to describe, explain and predict the energy transfers and transformations that are pivotal to modern industrial societies. An understanding of heating processes, nuclear reactions and electricity is essential to appreciate how global energy needs are met. Students investigate heating processes, apply the nuclear model of the atom to investigate radioactivity, and learn how nuclear reactions convert mass.",
+            "learning_goals": [
+              "Describe ideas and findings about heating processes, ionising radiation and nuclear.",
+              "Apply understanding of heating processes, ionising radiation and nuclear reactions, and.",
+              "Analyse data about heating processes, ionising radiation and nuclear reactions, and electrical."
+            ],
+            "reference_points": [
+              "This unit covers Heating processes, Ionising radiation and nuclear reactions, and Electrical circuits.",
+              "Contexts include technologies related to nuclear and thermal energy, electrical energy production, radiopharmaceuticals and electricity in the home; and related areas of science.",
+              "In Unit 1, students explore the ways Physics is used to describe, explain and predict the energy transfers and transformations that are pivotal to modern industrial societies. An."
+            ],
+            "source_excerpt": "In Unit 1, students explore the ways Physics is used to describe, explain and predict the energy transfers and transformations that are pivotal to modern industrial societies. An understanding of heating processes, nuclear reactions and electricity is essential to appreciate how global energy needs are met. Students investigate heating processes, apply the nuclear model of the atom to investigate radioactivity, and learn how nuclear reactions convert mass into energy. They examine the movement of electrical charge in circuits and use this to analyse and design Contexts that could be investigated in this unit include technologies related to nuclear and thermal energy, electrical energy production, radiopharmaceuticals and electricity in the home; and related areas of science such as nuclear fusion in stars. Through the investigation of these contexts, students may explore the challenge."
+          }
+        },
+        "signature": "3f0e0c8770a0cc8b74f8ff7f5987ea6b023f73f073ea9b0a8c71b07b24f187cd0166dc09fbd5b1faf6a8e51c644868cb0003e9ed8604925928d5cefc58853e0a",
+        "publicKey": "2002a0794d4723c48a969ac7ba2728b33cf688ecf13bee46a5ccb3607d9e3a13"
+      }
+    },
+    {
+      "assignmentId": "asg_05cf4cce-c94a-4f92-be3f-f7e1c763962b",
+      "createdAt": "2026-03-14T15:15:31.529Z",
+      "learnerId": "learner-demo-1",
+      "deviceId": "device-demo-1",
+      "status": "pending",
+      "envelope": {
+        "envelope": {
+          "version": "1.0",
+          "envelopeId": "env_5b20631a-2297-4b4b-b163-caec72d05925",
+          "seedId": "seed_b8d96435-102e-40df-9011-1659b82b3bca",
+          "issuedAt": "2026-03-14T15:15:31.529Z",
+          "issuer": {
+            "orgId": "seedling-labs",
+            "keyId": "seedling-key-1"
+          },
+          "learnerId": "learner-demo-1",
+          "deviceId": "device-demo-1",
+          "pack": {
+            "packId": "g11-physics-en-core",
+            "version": "1.0.0",
+            "grade": "11",
+            "subject": "physics",
+            "language": "English",
+            "templateId": "physics_v1"
+          },
+          "delivery": {
+            "channel": "dashboard",
+            "sourceName": "snr_physics_25_syll.pdf"
+          },
+          "seed": {
+            "raw": "G11|Physics|Thermal Nuclear And Electrical Physics|Lang:English|Ctx:Local Science Examples|Mode:Visual",
+            "grade": "11",
+            "subject": "physics",
+            "topic": "thermal nuclear and electrical physics",
+            "language": "English",
+            "context": "Local Science Examples",
+            "mode": "visual"
+          },
+          "guidance": {
+            "source_title": "Physics 2025 v1.3 General senior syllabus",
+            "focus_heading": "Thermal, nuclear and electrical physics",
+            "focus_summary": "In Unit 1, students explore the ways Physics is used to describe, explain and predict the energy transfers and transformations that are pivotal to modern industrial societies. An understanding of heating processes, nuclear reactions and electricity is essential to appreciate how global energy needs are met. Students investigate heating processes, apply the nuclear model of the atom to investigate radioactivity, and learn how nuclear reactions convert mass.",
+            "learning_goals": [
+              "Describe ideas and findings about heating processes, ionising radiation and nuclear.",
+              "Apply understanding of heating processes, ionising radiation and nuclear reactions, and.",
+              "Analyse data about heating processes, ionising radiation and nuclear reactions, and electrical."
+            ],
+            "reference_points": [
+              "This unit covers Heating processes, Ionising radiation and nuclear reactions, and Electrical circuits.",
+              "Contexts include technologies related to nuclear and thermal energy, electrical energy production, radiopharmaceuticals and electricity in the home; and related areas of science.",
+              "In Unit 1, students explore the ways Physics is used to describe, explain and predict the energy transfers and transformations that are pivotal to modern industrial societies. An."
+            ],
+            "source_excerpt": "In Unit 1, students explore the ways Physics is used to describe, explain and predict the energy transfers and transformations that are pivotal to modern industrial societies. An understanding of heating processes, nuclear reactions and electricity is essential to appreciate how global energy needs are met. Students investigate heating processes, apply the nuclear model of the atom to investigate radioactivity, and learn how nuclear reactions convert mass into energy. They examine the movement of electrical charge in circuits and use this to analyse and design Contexts that could be investigated in this unit include technologies related to nuclear and thermal energy, electrical energy production, radiopharmaceuticals and electricity in the home; and related areas of science such as nuclear fusion in stars. Through the investigation of these contexts, students may explore the challenge."
+          }
+        },
+        "signature": "e48610ef092ffea674c38d12bad4988aa879bc5c9900c8c25cbb3c272b16c61be00a9bb51a4fdc14cbf8c7157a20a2b55afe403e0bc35e4b6749df801a930205",
+        "publicKey": "2002a0794d4723c48a969ac7ba2728b33cf688ecf13bee46a5ccb3607d9e3a13"
+      }
+    },
+    {
+      "assignmentId": "asg_27c10297-b9c4-4fb5-ac56-965c7bde03d9",
+      "createdAt": "2026-03-14T14:04:49.243Z",
+      "learnerId": "learner-demo-1",
+      "deviceId": "device-demo-1",
+      "status": "pending",
+      "envelope": {
+        "envelope": {
+          "version": "1.0",
+          "envelopeId": "env_61647d78-d431-41d5-b9b5-a65bbcdeec17",
+          "seedId": "seed_e5eca7e5-4f28-48d9-b52c-fe85c53e2169",
+          "issuedAt": "2026-03-14T14:04:49.243Z",
+          "issuer": {
+            "orgId": "seedling-labs",
+            "keyId": "seedling-key-1"
+          },
+          "learnerId": "learner-demo-1",
+          "deviceId": "device-demo-1",
+          "pack": {
+            "packId": "g11-physics-en-core",
+            "version": "1.0.0",
+            "grade": "11",
+            "subject": "physics",
+            "language": "English",
+            "templateId": "physics_v1"
+          },
+          "delivery": {
+            "channel": "sync"
+          },
+          "seed": {
+            "raw": "G11|Physics|Thermal Nuclear And Electrical Physics|Lang:English|Ctx:Local Science Examples|Mode:Visual",
+            "grade": "11",
+            "subject": "physics",
+            "topic": "thermal nuclear and electrical physics",
+            "language": "English",
+            "context": "Local Science Examples",
+            "mode": "visual"
+          },
+          "guidance": {
+            "source_title": "Physics 2025 v1.3 General senior syllabus",
+            "focus_heading": "Thermal, nuclear and electrical physics",
+            "focus_summary": "In Unit 1, students explore the ways Physics is used to describe, explain and predict the energy transfers and transformations that are pivotal to modern industrial societies. An understanding of heating processes, nuclear reactions and electricity is essential to appreciate how global energy needs are met. Students investigate heating processes, apply the nuclear model of the atom to investigate radioactivity, and learn how nuclear reactions convert mass.",
+            "learning_goals": [
+              "Describe ideas and findings about heating processes, ionising radiation and nuclear.",
+              "Apply understanding of heating processes, ionising radiation and nuclear reactions, and.",
+              "Analyse data about heating processes, ionising radiation and nuclear reactions, and electrical."
+            ],
+            "reference_points": [
+              "This unit covers Heating processes, Ionising radiation and nuclear reactions, and Electrical circuits.",
+              "Contexts include technologies related to nuclear and thermal energy, electrical energy production, radiopharmaceuticals and electricity in the home; and related areas of science.",
+              "In Unit 1, students explore the ways Physics is used to describe, explain and predict the energy transfers and transformations that are pivotal to modern industrial societies. An."
+            ],
+            "source_excerpt": "In Unit 1, students explore the ways Physics is used to describe, explain and predict the energy transfers and transformations that are pivotal to modern industrial societies. An understanding of heating processes, nuclear reactions and electricity is essential to appreciate how global energy needs are met. Students investigate heating processes, apply the nuclear model of the atom to investigate radioactivity, and learn how nuclear reactions convert mass into energy. They examine the movement of electrical charge in circuits and use this to analyse and design Contexts that could be investigated in this unit include technologies related to nuclear and thermal energy, electrical energy production, radiopharmaceuticals and electricity in the home; and related areas of science such as nuclear fusion in stars. Through the investigation of these contexts, students may explore the challenge."
+          }
+        },
+        "signature": "6222d9ddae3a2c8662244a5fd2552b6a68ef3095410662b5a388d1dfcdcdeeba18298d71e8998c4087e938c761afce9a2ce72b85943c99ab9278c50f945a380f",
+        "publicKey": "2002a0794d4723c48a969ac7ba2728b33cf688ecf13bee46a5ccb3607d9e3a13"
+      }
+    },
+    {
+      "assignmentId": "asg_c16b7c89-97a8-47f2-9e17-174ad46fd23a",
+      "createdAt": "2026-03-14T13:21:43.465Z",
+      "learnerId": "learner-demo-1",
+      "deviceId": "device-demo-1",
+      "status": "pending",
+      "envelope": {
+        "envelope": {
+          "version": "1.0",
+          "envelopeId": "env_9e7e5556-be18-461d-a902-df89e7480e8a",
+          "seedId": "seed_83b245e2-55bd-45e4-b276-058c74fbd368",
+          "issuedAt": "2026-03-14T13:21:43.465Z",
+          "issuer": {
+            "orgId": "seedling-labs",
+            "keyId": "seedling-key-1"
+          },
+          "learnerId": "learner-demo-1",
+          "deviceId": "device-demo-1",
+          "pack": {
+            "packId": "g11-physics-en-core",
+            "version": "1.0.0",
+            "grade": "11",
+            "subject": "physics",
+            "language": "English",
+            "templateId": "physics_v1"
+          },
+          "delivery": {
+            "channel": "sync",
+            "sourceName": "snr_physics_25_syll.pdf"
+          },
+          "seed": {
+            "raw": "G11|Physics|Thermal Nuclear And Electrical Physics|Lang:English|Ctx:Local Science Examples|Mode:Visual",
+            "grade": "11",
+            "subject": "physics",
+            "topic": "thermal nuclear and electrical physics",
+            "language": "English",
+            "context": "Local Science Examples",
+            "mode": "visual"
+          },
+          "guidance": {
+            "source_title": "Physics 2025 v1.3 General senior syllabus",
+            "focus_heading": "Thermal, nuclear and electrical physics",
+            "focus_summary": "In Unit 1, students explore the ways Physics is used to describe, explain and predict the energy transfers and transformations that are pivotal to modern industrial societies. An understanding of heating processes, nuclear reactions and electricity is essential to appreciate how global energy needs are met. Students investigate heating processes, apply the nuclear model of the atom to investigate radioactivity, and learn how nuclear reactions convert mass.",
+            "learning_goals": [
+              "Describe ideas and findings about heating processes, ionising radiation and nuclear.",
+              "Apply understanding of heating processes, ionising radiation and nuclear reactions, and.",
+              "Analyse data about heating processes, ionising radiation and nuclear reactions, and electrical."
+            ],
+            "reference_points": [
+              "This unit covers Heating processes, Ionising radiation and nuclear reactions, and Electrical circuits.",
+              "Contexts include technologies related to nuclear and thermal energy, electrical energy production, radiopharmaceuticals and electricity in the home; and related areas of science.",
+              "In Unit 1, students explore the ways Physics is used to describe, explain and predict the energy transfers and transformations that are pivotal to modern industrial societies. An."
+            ],
+            "source_excerpt": "In Unit 1, students explore the ways Physics is used to describe, explain and predict the energy transfers and transformations that are pivotal to modern industrial societies. An understanding of heating processes, nuclear reactions and electricity is essential to appreciate how global energy needs are met. Students investigate heating processes, apply the nuclear model of the atom to investigate radioactivity, and learn how nuclear reactions convert mass into energy. They examine the movement of electrical charge in circuits and use this to analyse and design Contexts that could be investigated in this unit include technologies related to nuclear and thermal energy, electrical energy production, radiopharmaceuticals and electricity in the home; and related areas of science such as nuclear fusion in stars. Through the investigation of these contexts, students may explore the challenge."
+          }
+        },
+        "signature": "5d8ec80cc92af050a65793889af309ed3023424f27e4b89c7f7889cc2b5f44653bf1e3d269c1d53eccded41a4ae6cf63660d96e4724d99a5a365ebaa90666505",
+        "publicKey": "2002a0794d4723c48a969ac7ba2728b33cf688ecf13bee46a5ccb3607d9e3a13"
+      }
+    },
+    {
+      "assignmentId": "asg_765e2a71-a726-4845-a2b6-846c67c4b54b",
+      "createdAt": "2026-03-14T12:31:33.037Z",
+      "learnerId": "learner-demo-1",
+      "deviceId": "device-demo-1",
+      "status": "pending",
+      "envelope": {
+        "envelope": {
+          "version": "1.0",
+          "envelopeId": "env_4a22422b-458f-4da5-89bd-096e03e4d0c8",
+          "seedId": "seed_4b74df88-132e-46e3-8cc6-f92372e524d9",
+          "issuedAt": "2026-03-14T12:31:33.037Z",
+          "issuer": {
+            "orgId": "seedling-labs",
+            "keyId": "seedling-key-1"
+          },
+          "learnerId": "learner-demo-1",
+          "deviceId": "device-demo-1",
+          "pack": {
+            "packId": "g11-physics-en-core",
+            "version": "1.0.0",
+            "grade": "11",
+            "subject": "physics",
+            "language": "English",
+            "templateId": "physics_v1"
+          },
+          "delivery": {
+            "channel": "sync"
+          },
+          "seed": {
+            "raw": "G11|Physics|Thermal Nuclear And Electrical Physics|Lang:English|Ctx:Local Science Examples|Mode:Visual",
+            "grade": "11",
+            "subject": "physics",
+            "topic": "thermal nuclear and electrical physics",
+            "language": "English",
+            "context": "Local Science Examples",
+            "mode": "visual"
+          }
+        },
+        "signature": "8a56a19046b4ef6f1cc8b9ae2ab454b3579fd9504ba9e00b1163746d1f54bd177e087a82b6712f7a472b1651e450f49f23d651a551081a3d282448450396890f",
+        "publicKey": "2002a0794d4723c48a969ac7ba2728b33cf688ecf13bee46a5ccb3607d9e3a13"
+      }
+    },
+    {
+      "assignmentId": "asg_f6d4a0db-c3b6-4532-9440-51b4da54fe8f",
+      "createdAt": "2026-03-14T12:31:31.862Z",
+      "learnerId": "learner-demo-1",
+      "deviceId": "device-demo-1",
+      "status": "pending",
+      "envelope": {
+        "envelope": {
+          "version": "1.0",
+          "envelopeId": "env_ef05a0c6-a924-452f-8aee-a0ac068ed2c2",
+          "seedId": "seed_9b276aca-e5a4-4e0c-af2c-969d151c7fbe",
+          "issuedAt": "2026-03-14T12:31:31.862Z",
+          "issuer": {
+            "orgId": "seedling-labs",
+            "keyId": "seedling-key-1"
+          },
+          "learnerId": "learner-demo-1",
+          "deviceId": "device-demo-1",
+          "pack": {
+            "packId": "g11-physics-en-core",
+            "version": "1.0.0",
+            "grade": "11",
+            "subject": "physics",
+            "language": "English",
+            "templateId": "physics_v1"
+          },
+          "delivery": {
+            "channel": "sync"
+          },
+          "seed": {
+            "raw": "G11|Physics|Thermal Nuclear And Electrical Physics|Lang:English|Ctx:Local Science Examples|Mode:Visual",
+            "grade": "11",
+            "subject": "physics",
+            "topic": "thermal nuclear and electrical physics",
+            "language": "English",
+            "context": "Local Science Examples",
+            "mode": "visual"
+          }
+        },
+        "signature": "1220763f8e90d41265652b21b5524c58ddaa43f69275f26bbfce99deb9b9704e8d7d4b84ce8432f64b7b97ea2a24d244ccb262df85cffea251154d4ff54f1e0b",
+        "publicKey": "2002a0794d4723c48a969ac7ba2728b33cf688ecf13bee46a5ccb3607d9e3a13"
+      }
+    },
+    {
+      "assignmentId": "asg_86677ca8-cec0-4b6a-8206-54811efca93e",
+      "createdAt": "2026-03-14T12:26:29.236Z",
+      "learnerId": "learner-demo-1",
+      "deviceId": "device-demo-1",
+      "status": "pending",
+      "envelope": {
+        "envelope": {
+          "version": "1.0",
+          "envelopeId": "env_d566ce60-59d4-4bf4-9578-8ddd3d37b971",
+          "seedId": "seed_2e6fff11-b91b-4110-98b8-a91b228ca126",
+          "issuedAt": "2026-03-14T12:26:29.236Z",
+          "issuer": {
+            "orgId": "seedling-labs",
+            "keyId": "seedling-key-1"
+          },
+          "learnerId": "learner-demo-1",
+          "deviceId": "device-demo-1",
+          "pack": {
+            "packId": "g11-physics-en-core",
+            "version": "1.0.0",
+            "grade": "11",
+            "subject": "physics",
+            "language": "English",
+            "templateId": "physics_v1"
+          },
+          "delivery": {
+            "channel": "sync"
+          },
+          "seed": {
+            "raw": "G11|Physics|Thermal Nuclear And Electrical Physics|Lang:English|Ctx:Local Science Examples|Mode:Visual",
+            "grade": "11",
+            "subject": "physics",
+            "topic": "thermal nuclear and electrical physics",
+            "language": "English",
+            "context": "Local Science Examples",
+            "mode": "visual"
+          }
+        },
+        "signature": "c8d29cab54374ca8eb3da1c0c5881c6af70d74298a197c77a2dfc58aa93c96b6719b01c323ac8f84e4a86b5a33a9617aef9feb723a0fb2139c741b2df9f01109",
+        "publicKey": "2002a0794d4723c48a969ac7ba2728b33cf688ecf13bee46a5ccb3607d9e3a13"
+      }
+    }
+  ],
+  "keys": [
+    {
+      "keyId": "seedling-key-1",
+      "orgId": "seedling-labs",
+      "createdAt": "2026-03-14T12:24:13.599Z",
+      "publicKey": "2002a0794d4723c48a969ac7ba2728b33cf688ecf13bee46a5ccb3607d9e3a13",
+      "privateKey": "70e71380f61129fd1e1c8e439d03d8d95c3b2dbf790f4b1fd240e8b58bd3c7f92002a0794d4723c48a969ac7ba2728b33cf688ecf13bee46a5ccb3607d9e3a13"
+    }
+  ],
+  "learners": [
+    {
+      "learnerId": "learner-demo-1",
+      "deviceId": "device-demo-1",
+      "name": "Demo Learner",
+      "grade": "11",
+      "preferredLanguage": "English",
+      "createdAt": "2026-03-14T12:28:02.012Z",
+      "updatedAt": "2026-03-14T12:28:02.012Z"
+    }
+  ],
+  "packs": [
+    {
+      "packId": "g5-math-en-core",
+      "version": "1.0.0",
+      "grade": "5",
+      "subject": "math",
+      "language": "English",
+      "templateId": "fractions_v1",
+      "description": "Default Grade 5 math pack",
+      "status": "active",
+      "updatedAt": "2026-03-14T23:45:28.082Z"
+    },
+    {
+      "packId": "g11-physics-en-core",
+      "version": "1.0.0",
+      "grade": "11",
+      "subject": "physics",
+      "language": "English",
+      "templateId": "physics_v1",
+      "description": "Senior physics demo pack",
+      "status": "active",
+      "updatedAt": "2026-03-14T12:26:25.377Z"
+    }
+  ],
+  "summaries": [
+    {
+      "summaryId": "device-demo-1-lesson_g11_thermal_nuclear_and_electrical_physics_local_science_examples",
+      "learnerId": "learner-demo-1",
+      "deviceId": "device-demo-1",
+      "lessonId": "lesson_g11_thermal_nuclear_and_electrical_physics_local_science_examples",
+      "generatedAt": "2026-03-14T13:33:41.735Z",
+      "answeredCount": 3,
+      "correctCount": 1,
+      "questionCount": 5,
+      "syncedAt": "2026-03-14T13:34:18.769Z"
+    }
+  ]
+}
