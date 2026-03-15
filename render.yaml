@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: seedling-control-plane
+    runtime: node
+    rootDir: .
+    buildCommand: npm install && npm run build
+    startCommand: npm --workspace @seedling/control-plane run start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: CONTROL_PLANE_ALLOWED_ORIGINS
+        sync: false
+  - type: web
+    name: seedling-seed-bridge
+    runtime: node
+    rootDir: .
+    buildCommand: npm install
+    startCommand: npm --workspace @seedling/seed-bridge run start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: SEED_BRIDGE_ALLOWED_ORIGINS
+        sync: false

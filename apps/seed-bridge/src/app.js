@@ -6,13 +6,44 @@ import { createApiRouter } from "./routes/api.js";
 import { createTwilioRouter } from "./routes/twilio.js";
 import { createTwilioService } from "./twilio.js";
 
+function parseAllowedOrigins(value) {
+  return (value || "")
+    .split(",")
+    .map((origin) => origin.trim())
+    .filter(Boolean);
+}
+
+function applyCors(request, response, allowedOrigins) {
+  const origin = request.headers.origin;
+
+  if (!origin || !allowedOrigins.includes(origin)) {
+    return;
+  }
+
+  response.header("Access-Control-Allow-Origin", origin);
+  response.header("Vary", "Origin");
+  response.header("Access-Control-Allow-Headers", "Content-Type, Authorization");
+  response.header("Access-Control-Allow-Methods", "GET,POST,OPTIONS");
+}
+
 export function createApp({ env = process.env, lessonAdapter, twilioService } = {}) {
   const app = express();
+  const allowedOrigins = parseAllowedOrigins(env.SEED_BRIDGE_ALLOWED_ORIGINS);
   const resolvedLessonAdapter = lessonAdapter || createLessonEngineAdapter({ env });
   const resolvedTwilioService =
     twilioService || createTwilioService({ env, lessonAdapter: resolvedLessonAdapter });
 
   app.disable("x-powered-by");
+  app.use((request, response, next) => {
+    applyCors(request, response, allowedOrigins);
+
+    if (request.method === "OPTIONS") {
+      response.status(204).end();
+      return;
+    }
+
+    next();
+  });
   app.use(express.json({ limit: "100kb" }));
   app.use(express.urlencoded({ extended: false }));
 

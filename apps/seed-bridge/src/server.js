@@ -5,8 +5,8 @@ import { createApp } from "./app.js";
 
 export async function startServer({
   env = process.env,
-  host = env.SEED_BRIDGE_HOST || "127.0.0.1",
-  port = Number(env.SEED_BRIDGE_PORT || 4010),
+  host = env.SEED_BRIDGE_HOST || "0.0.0.0",
+  port = Number(env.PORT || env.SEED_BRIDGE_PORT || 4010),
 } = {}) {
   const app = createApp({ env });
 
@@ -27,8 +27,8 @@ if (isEntrypoint) {
     .then(({ server }) => {
       const address = server.address();
       const resolvedHost =
-        typeof address === "object" && address ? address.address : "127.0.0.1";
-      const resolvedPort = typeof address === "object" && address ? address.port : 4010;
+        typeof address === "object" && address ? address.address : "0.0.0.0";
+      const resolvedPort = typeof address === "object" && address ? address.port : port;
 
       console.log(`Seed bridge listening on http://${resolvedHost}:${resolvedPort}`);
     })

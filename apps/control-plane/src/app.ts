@@ -14,6 +14,30 @@ import {
 import { extractLessonContentFromFile } from './file-extract.js'
 import { ControlPlaneStore } from './store.js'
 
+function parseAllowedOrigins(value: string | undefined) {
+  return (value ?? '')
+    .split(',')
+    .map((origin) => origin.trim())
+    .filter(Boolean)
+}
+
+function applyCors(
+  request: express.Request,
+  response: express.Response,
+  allowedOrigins: string[],
+) {
+  const origin = request.headers.origin
+
+  if (!origin || !allowedOrigins.includes(origin)) {
+    return
+  }
+
+  response.header('Access-Control-Allow-Origin', origin)
+  response.header('Vary', 'Origin')
+  response.header('Access-Control-Allow-Headers', 'Content-Type, Authorization')
+  response.header('Access-Control-Allow-Methods', 'GET,POST,OPTIONS')
+}
+
 function requireString(
   body: Record<string, unknown> | undefined,
   field: string,
@@ -299,6 +323,7 @@ export function createApp({
   store?: ControlPlaneStore
 } = {}) {
   const app = express()
+  const allowedOrigins = parseAllowedOrigins(process.env.CONTROL_PLANE_ALLOWED_ORIGINS)
   const upload = multer({
     limits: {
       fileSize: 12 * 1024 * 1024,
@@ -307,6 +332,16 @@ export function createApp({
   })
 
   app.disable('x-powered-by')
+  app.use((request, response, next) => {
+    applyCors(request, response, allowedOrigins)
+
+    if (request.method === 'OPTIONS') {
+      response.status(204).end()
+      return
+    }
+
+    next()
+  })
   app.use(express.json({ limit: '1mb' }))
 
   app.get('/api/health', (_request, response) => {
